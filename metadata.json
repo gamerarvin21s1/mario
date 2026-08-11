@@ -1,0 +1,6 @@
+{
+  "name": "Jump Hero 2D",
+  "description": "An original 2D side-scrolling platformer game with 25 levels, customization, custom head photos, local multiplayer, and Persian RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
